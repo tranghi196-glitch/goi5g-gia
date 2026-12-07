@@ -1,6 +1,6 @@
 {
-  "pb": "2026-12-04.1",
-  "moTa": "Bảng giá tham khảo cập nhật 04/12/2026",
+  "pb": "2026-12-07.1",
+  "moTa": "Bảng giá tham khảo cập nhật 07/12/2026 (224 gói)",
   "appToiThieu": "1.9.19",
   "NHOM_GOI": [
     {"id":"tatca","ten":"Tất cả"},
@@ -20,7 +20,7 @@
     "Box Đẳng cấp"
   ],
   "GOI_INTERNET": [
-    {"ma":"NETVT01","nhom":"giadinh","loai":"GPON","toc":"300Mbps","tb":"Modem WiFi 6","gia":{"T":195000,"H":null},"tv":{"T":[220000,245000,245000,275000],"H":[260000,285000,285000,315000]},"gocCombo":{"T":195000,"H":235000},"co3dv":true},
+    {"ma":"NETVT01","nhom":"giadinh","loai":"GPON","toc":"300Mbps","tb":"Modem WiFi 6","gia":{"T":195000,"H":235000},"tv":{"T":[220000,245000,245000,275000],"H":[260000,285000,285000,315000]},"gocCombo":{"T":195000,"H":235000},"co3dv":true},
     {"ma":"NETVT2","nhom":"giadinh","loai":"GPON","toc":"500Mbps – 1Gbps","tb":"Modem WiFi 6","gia":{"T":240000,"H":265000},"tv":{"T":[265000,290000,290000,320000],"H":[290000,315000,315000,345000]},"co3dv":true},
     {"ma":"MESHVT1","nhom":"giadinh","loai":"GPON","toc":"300Mbps","tb":"Modem WiFi 6 + 1 Mesh WiFi","mesh":true,"gia":{"T":210000,"H":255000},"tv":{"T":[235000,260000,260000,290000],"H":[280000,305000,305000,335000]},"co3dv":true},
     {"ma":"MESHVT2","nhom":"giadinh","loai":"GPON","toc":"500Mbps – 1Gbps","tb":"Modem WiFi 6 + 2 Mesh WiFi","mesh":true,"gia":{"T":245000,"H":289000},"tv":{"T":[270000,295000,295000,325000],"H":[314000,339000,339000,369000]},"co3dv":true},
@@ -71,7 +71,7 @@
     "camCong": 10000,
     "camThem1_3": 300000,
     "camThem7_30": 180000,
-    "tvLe": [30000,60000],
+    "tvLe": [30000,60000,50000,80000],
     "phiBoxThem": 250000,
     "tv3dv": [30000,50000],
     "tang12": 1,
